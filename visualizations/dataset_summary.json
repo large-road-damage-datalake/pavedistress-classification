@@ -2,16 +2,32 @@
   "total_images": 6032,
   "total_annotations": 6032,
   "total_classes": 5,
+  "annotated_images": 6032,
+  "annotation_coverage": 1.0,
+  "image_resolution_histogram": {
+    "3854x2065": 6032
+  },
+  "resolution_details": [
+    {
+      "resolution": "3854x2065",
+      "count": 6032
+    }
+  ],
   "splits_breakdown": {
     "data": {
       "images": 6032,
       "annotations": 6032,
+      "annotated_images": 6032,
+      "annotation_coverage": 1.0,
       "classes": {
         "Background": 2784,
         "Crack": 824,
         "Other": 956,
         "Patch": 1205,
         "Pothole": 263
+      },
+      "image_resolution_histogram": {
+        "3854x2065": 6032
       }
     }
   }
