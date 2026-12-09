@@ -19,7 +19,7 @@
     "task_classification": {
       "primary_task": "classification"
     },
-    "label_taxonomy_version": "road_damage_v2"
+    "label_taxonomy_version": "road_damage_v2.1"
   },
   "imaging_setup": {
     "camera": "Specialized pavement inspection vehicle with Basler raL2048-80km line-scan camera and infrared laser-assisted lighting",
@@ -86,7 +86,7 @@
     }
   ],
   "class_taxonomy": {
-    "version": "road_damage_v2",
+    "version": "road_damage_v2.1",
     "classes": [
       {
         "canonical_name": "class.negative",
