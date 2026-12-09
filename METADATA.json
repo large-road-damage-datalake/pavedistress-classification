@@ -4,7 +4,7 @@
     "id": "pavedistress-classification",
     "name": "PaveDistress",
     "short_name": "pavedistress-cls",
-    "description": "Classification packaging of PaveDistress with image-level pavement distress labels across crack, patch, pothole, other, and background categories.",
+    "description": "PaveDistress is a pavement image classification dataset collected on the S315 highway in China, with image-level labels for crack, patch, pothole, other, and background categories.",
     "year": 2024
   },
   "project_context": {
@@ -243,15 +243,15 @@
     "countries": [
       {
         "name": "China",
-        "image_count": 1087,
-        "annotated_image_count": 1087,
-        "annotation_coverage": 1
+        "image_count": 6032,
+        "annotated_image_count": 6032,
+        "annotation_coverage": 1.0
       }
     ],
     "temporal_scope": "Published 2024 (Mendeley Data v1, 2024-10-07); collected along the Bayanhaote-Erkehashiha (Qingshui River to Minqin Highway) segment of the S315 highway, China (39.3282\u00b0 N, 102.1145\u00b0 E)"
   },
   "quality_assurance": {
-    "annotation_quality": "Image-level folder labels assigned across five top-level categories (Background: 2,784; Crack: 824 across subfolders Longitudial crack [539], Map crack [184], and Transverse crack [101]; Other: 956; Patch: 1,205; Pothole: 263). Each 3854x2065 line-scan frame covers a 3.9 m x 2.1 m road area at ~1 mm spatial resolution. All 1,596 .png files in the source deposit are JPEG-encoded streams with a .png extension; across the 6,032 files there are 4,885 unique SHA-256 hashes (including 1,109 same-stem .jpg/.png byte-identical pairs within Crack, Patch, and Pothole, 1 duplicate copy in Background, 25 cross-subfolder duplicates within Crack, and 12 cross-class duplicate groups).",
+    "annotation_quality": "Image-level folder labels assigned across five top-level categories (Background: 2,784; Crack: 824 across subfolders Longitudinal crack [539], Map crack [184], and Transverse crack [101]; Other: 956; Patch: 1,205; Pothole: 263). Each 3854x2065 line-scan frame covers a 3.9 m x 2.1 m road area at ~1 mm spatial resolution.",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published dataset"
   },
