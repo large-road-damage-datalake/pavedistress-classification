@@ -99,7 +99,6 @@
         "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "Background",
           "negative",
           "normal",
           "intact"
@@ -110,7 +109,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Image-level class for images with no target damage."
       },
       {
         "canonical_name": "crack",
@@ -132,7 +132,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Linear fracture in the pavement surface. Used when the source does not distinguish crack types."
       },
       {
         "canonical_name": "class.unknown",
@@ -155,7 +156,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "lossy",
-        "mapping_confidence": "medium"
+        "mapping_confidence": "medium",
+        "description": "Source label that could not be mapped to a canonical class."
       },
       {
         "canonical_name": "repair.general",
@@ -178,7 +180,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Repaired pavement area, such as a patch or repaired crack, when the source does not give the repair type."
       },
       {
         "canonical_name": "pothole",
@@ -200,7 +203,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Bowl-shaped hole where pavement material has broken away."
       }
     ],
     "damage_types": [
