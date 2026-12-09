@@ -91,7 +91,7 @@
       {
         "canonical_name": "class.negative",
         "display_name": "Negative",
-        "damage_family": "non_damage",
+        "damage_family": null,
         "damage_subtype": "negative",
         "role": "negative",
         "semantic_role": "absence",
@@ -109,7 +109,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -131,13 +131,13 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
         "canonical_name": "class.unknown",
         "display_name": "Unknown",
-        "damage_family": "unknown",
+        "damage_family": null,
         "damage_subtype": "unknown",
         "role": "unknown",
         "semantic_role": "unknown",
@@ -177,7 +177,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -199,7 +199,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       }
     ],
