@@ -1,7 +1,7 @@
 {
   "total_images": 6032,
   "total_annotations": 6032,
-  "total_classes": 5,
+  "total_classes": 7,
   "annotated_images": 6032,
   "annotation_coverage": 1.0,
   "image_resolution_histogram": {
@@ -21,7 +21,9 @@
       "annotation_coverage": 1.0,
       "classes": {
         "Background": 2784,
-        "Crack": 824,
+        "Longitudial crack": 539,
+        "Map crack": 184,
+        "Transverse crack": 101,
         "Other": 956,
         "Patch": 1205,
         "Pothole": 263

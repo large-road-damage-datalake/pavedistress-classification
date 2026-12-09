@@ -17,11 +17,19 @@
           "y": 0.0
         },
         {
-          "x": "Crack",
+          "x": "Longitudial crack",
           "y": 0.0
         },
         {
           "x": "Pothole",
+          "y": 0.0
+        },
+        {
+          "x": "Map crack",
+          "y": 0.0
+        },
+        {
+          "x": "Transverse crack",
           "y": 0.0
         }
       ]

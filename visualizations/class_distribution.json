@@ -4,14 +4,18 @@
   "data": {
     "labels": [
       "Background",
-      "Crack",
+      "Longitudial crack",
+      "Map crack",
+      "Transverse crack",
       "Other",
       "Patch",
       "Pothole"
     ],
     "values": [
       2784,
-      824,
+      539,
+      184,
+      101,
       956,
       1205,
       263
@@ -19,7 +23,9 @@
     "total": 6032,
     "percentages": [
       46.15,
-      13.66,
+      8.94,
+      3.05,
+      1.67,
       15.85,
       19.98,
       4.36

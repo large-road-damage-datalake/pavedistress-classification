@@ -7,7 +7,7 @@ PaveDistress is a task-specific package derived from the Mendeley Data dataset.
 - Task: classification
 - Images: 6032
 - Annotations: 6032
-- Classes: 5 (Background, Crack, Other, Patch, Pothole)
+- Classes: 7 (Background, Longitudial crack, Transverse crack, Map crack, Other, Patch, Pothole)
 - Annotation format: image-level labels in class folders
 
 This package contains 6,032 high-resolution pavement images (3854x2065, covering 3.9 m x 2.1 m at ~1 mm spatial resolution) captured by a specialized pavement inspection vehicle with a Basler raL2048-80km line-scan camera and infrared laser-assisted lighting along the Bayanhaote-Erkehashiha (Qingshui River to Minqin Highway) segment of the S315 highway in China (39.3282° N, 102.1145° E).
@@ -15,7 +15,10 @@ This package contains 6,032 high-resolution pavement images (3854x2065, covering
 ### Class Breakdown
 
 - **Background**: 2,784 files
-- **Crack**: 824 files across three source subfolders: `Longitudial crack` (539), `Map crack` (184), and `Transverse crack` (101)
+- **Crack** (source folder, 824 files) is split into its three sub-folders, each kept as its own class:
+  - **Longitudial crack**: 539 files (longitudinal cracks)
+  - **Transverse crack**: 101 files
+  - **Map crack**: 184 files (map, i.e. alligator, cracking)
 - **Other**: 956 files (road structures such as manhole covers, road studs, expansion joints, guardrail posts, water stains, and uncertain images)
 - **Patch**: 1,205 files (repaired cracks and patched areas)
 - **Pothole**: 263 files

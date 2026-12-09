@@ -4,7 +4,7 @@
     "id": "pavedistress-classification",
     "name": "PaveDistress",
     "short_name": "pavedistress-cls",
-    "description": "PaveDistress is a pavement image classification dataset collected on the S315 highway in China, with image-level labels for crack, patch, pothole, other, and background categories.",
+    "description": "PaveDistress is a pavement image classification dataset collected on the S315 highway in China, with image-level labels for longitudinal, transverse and map cracks, patch, pothole, other, and background categories.",
     "year": 2024
   },
   "project_context": {
@@ -19,7 +19,7 @@
     "task_classification": {
       "primary_task": "classification"
     },
-    "label_taxonomy_version": "road_damage_v2.1"
+    "label_taxonomy_version": "road_damage_v2.2"
   },
   "imaging_setup": {
     "camera": "Specialized pavement inspection vehicle with Basler raL2048-80km line-scan camera and infrared laser-assisted lighting",
@@ -48,45 +48,86 @@
           "description": "Road surface without visible target distress",
           "color": "#00AA00",
           "canonical_name": "class.negative",
-          "instances": 2784
+          "instances": 2784,
+          "source_values": [
+            "Background"
+          ]
         },
         {
           "id": 1,
-          "name": "Crack",
-          "description": "Pavement cracks across three source subfolders: Longitudial crack (539), Map crack (184), and Transverse crack (101)",
+          "name": "Longitudial crack",
+          "description": "Longitudinal cracks (source folder Crack/Longitudial crack)",
           "color": "#FF0000",
-          "canonical_name": "crack",
-          "instances": 824
+          "canonical_name": "crack.longitudinal",
+          "instances": 539,
+          "source_values": [
+            "Crack/Longitudial crack"
+          ]
         },
         {
           "id": 2,
+          "name": "Transverse crack",
+          "description": "Transverse cracks (source folder Crack/Transverse crack)",
+          "color": "#FF7043",
+          "canonical_name": "crack.transverse",
+          "instances": 101,
+          "source_values": [
+            "Crack/Transverse crack"
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Map crack",
+          "description": "Map (alligator) cracking: interconnected cracks forming small polygons (source folder Crack/Map crack)",
+          "color": "#B71C1C",
+          "canonical_name": "crack.alligator",
+          "instances": 184,
+          "source_values": [
+            "Crack/Map crack"
+          ]
+        },
+        {
+          "id": 4,
           "name": "Other",
           "description": "Road structures and non-target surface features (manhole covers, road studs, expansion joints, guardrail posts, water stains, and uncertain images)",
           "color": "#C468DF",
           "canonical_name": "class.unknown",
-          "instances": 956
+          "instances": 956,
+          "source_values": [
+            "Other"
+          ]
         },
         {
-          "id": 3,
+          "id": 5,
           "name": "Patch",
           "description": "Repaired cracks and patched pavement areas",
           "color": "#EDB751",
           "canonical_name": "repair.general",
-          "instances": 1205
+          "instances": 1205,
+          "source_values": [
+            "Patch"
+          ]
         },
         {
-          "id": 4,
+          "id": 6,
           "name": "Pothole",
           "description": "Pavement potholes",
           "color": "#497A8B",
           "canonical_name": "pothole",
-          "instances": 263
+          "instances": 263,
+          "source_values": [
+            "Pothole"
+          ]
         }
-      ]
+      ],
+      "label_encoding": {
+        "kind": "folder_name",
+        "note": "Each image is labelled by its folder; the three crack classes are sub-folders of Crack."
+      }
     }
   ],
   "class_taxonomy": {
-    "version": "road_damage_v2.1",
+    "version": "road_damage_v2.2",
     "classes": [
       {
         "canonical_name": "class.negative",
@@ -99,41 +140,87 @@
         "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "negative",
-          "normal",
-          "intact"
+          "Negative",
+          "Background"
         ],
         "source_labels": [
           "Background"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "inferred",
         "mapping_confidence": "high",
-        "description": "Image-level class for images with no target damage."
+        "description": "Image-level class for images with no target damage.",
+        "mapping_note": "PaveDistress Background images show road surface with none of its distress classes."
       },
       {
-        "canonical_name": "crack",
-        "display_name": "Crack",
+        "canonical_name": "crack.longitudinal",
+        "display_name": "Longitudinal Crack",
         "damage_family": "crack",
-        "damage_subtype": "generic",
+        "damage_subtype": "longitudinal",
         "role": "damage_target",
         "semantic_role": "damage",
         "training_role": "target",
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "Crack",
-          "crack"
+          "Longitudinal Crack",
+          "Longitudial crack"
         ],
         "source_labels": [
-          "Crack"
+          "Longitudial crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "normalized",
         "mapping_confidence": "high",
-        "description": "Linear fracture in the pavement surface. Used when the source does not distinguish crack types."
+        "description": "Crack running roughly parallel to the road centreline."
+      },
+      {
+        "canonical_name": "crack.transverse",
+        "display_name": "Transverse Crack",
+        "damage_family": "crack",
+        "damage_subtype": "transverse",
+        "role": "damage_target",
+        "semantic_role": "damage",
+        "training_role": "target",
+        "status": "stable",
+        "is_damage_target": true,
+        "aliases": [
+          "Transverse Crack"
+        ],
+        "source_labels": [
+          "Transverse crack"
+        ],
+        "taxonomy_source": "codebook",
+        "taxonomy_unresolved": false,
+        "mapping_type": "exact",
+        "mapping_confidence": "high",
+        "description": "Crack running roughly perpendicular to the road centreline."
+      },
+      {
+        "canonical_name": "crack.alligator",
+        "display_name": "Alligator Crack",
+        "damage_family": "crack",
+        "damage_subtype": "alligator",
+        "role": "damage_target",
+        "semantic_role": "damage",
+        "training_role": "target",
+        "status": "stable",
+        "is_damage_target": true,
+        "aliases": [
+          "Alligator Crack",
+          "Map crack"
+        ],
+        "source_labels": [
+          "Map crack"
+        ],
+        "taxonomy_source": "codebook",
+        "taxonomy_unresolved": false,
+        "mapping_type": "inferred",
+        "mapping_confidence": "high",
+        "description": "Interconnected cracks forming small polygonal pieces like alligator skin, usually from fatigue under repeated wheel loads.",
+        "mapping_note": "Map cracking (Chinese \u9f9f\u88c2) is the interconnected-polygon cracking pattern that LRDDB calls alligator cracking."
       },
       {
         "canonical_name": "class.unknown",
@@ -146,9 +233,8 @@
         "status": "provisional",
         "is_damage_target": false,
         "aliases": [
-          "Other",
-          "other",
-          "unknown"
+          "Unknown",
+          "Other"
         ],
         "source_labels": [
           "Other"
@@ -157,7 +243,8 @@
         "taxonomy_unresolved": false,
         "mapping_type": "lossy",
         "mapping_confidence": "medium",
-        "description": "Source label that could not be mapped to a canonical class."
+        "description": "Source label that could not be mapped to a canonical class.",
+        "mapping_note": "PaveDistress 'Other' mixes manhole covers, road studs, joints, guardrail posts, water stains and uncertain images."
       },
       {
         "canonical_name": "repair.general",
@@ -170,16 +257,15 @@
         "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "Patch",
-          "patch",
-          "Repair"
+          "Repair",
+          "Patch"
         ],
         "source_labels": [
           "Patch"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "normalized",
         "mapping_confidence": "high",
         "description": "Repaired pavement area, such as a patch or repaired crack, when the source does not give the repair type."
       },
@@ -194,15 +280,14 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "Pothole",
-          "pothole"
+          "Pothole"
         ],
         "source_labels": [
           "Pothole"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Bowl-shaped hole where pavement material has broken away."
       }
@@ -224,7 +309,9 @@
     "image_format": "image_folder",
     "class_distribution": {
       "Background": 2784,
-      "Crack": 824,
+      "Longitudial crack": 539,
+      "Transverse crack": 101,
+      "Map crack": 184,
       "Other": 956,
       "Patch": 1205,
       "Pothole": 263
@@ -255,7 +342,7 @@
     "temporal_scope": "Published 2024 (Mendeley Data v1, 2024-10-07); collected along the Bayanhaote-Erkehashiha (Qingshui River to Minqin Highway) segment of the S315 highway, China (39.3282\u00b0 N, 102.1145\u00b0 E)"
   },
   "quality_assurance": {
-    "annotation_quality": "Image-level folder labels assigned across five top-level categories (Background: 2,784; Crack: 824 across subfolders Longitudinal crack [539], Map crack [184], and Transverse crack [101]; Other: 956; Patch: 1,205; Pothole: 263). Each 3854x2065 line-scan frame covers a 3.9 m x 2.1 m road area at ~1 mm spatial resolution.",
+    "annotation_quality": "Image-level folder labels. The source has five top-level categories (Background: 2,784; Crack: 824; Other: 956; Patch: 1,205; Pothole: 263); its Crack folder holds the sub-folders Longitudial crack [539], Map crack [184] and Transverse crack [101], which LRDDB keeps as separate classes. Each 3854x2065 line-scan frame covers a 3.9 m x 2.1 m road area at ~1 mm spatial resolution.",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published dataset"
   },

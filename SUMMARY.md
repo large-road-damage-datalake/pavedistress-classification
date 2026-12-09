@@ -5,7 +5,7 @@
 - Task: classification
 - Image count: 6032
 - Annotation count: 6032
-- Class setup: 5 (Background, Crack, Other, Patch, Pothole)
+- Class setup: 7 (Background, Longitudial crack, Transverse crack, Map crack, Other, Patch, Pothole)
 
 Primary references:
 - Dataset DOI: 10.17632/f46zt2g83x.1

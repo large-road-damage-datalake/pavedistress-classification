@@ -9,8 +9,10 @@
     "Background",
     "Patch",
     "Other",
-    "Crack",
-    "Pothole"
+    "Longitudial crack",
+    "Pothole",
+    "Map crack",
+    "Transverse crack"
   ],
   "z": [
     [
@@ -26,12 +28,20 @@
       956
     ],
     [
-      5208,
-      824
+      5493,
+      539
     ],
     [
       5769,
       263
+    ],
+    [
+      5848,
+      184
+    ],
+    [
+      5931,
+      101
     ]
   ],
   "description": "Value = number of images where class has exactly x objects."
