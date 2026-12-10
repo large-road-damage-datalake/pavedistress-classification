@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c1_Longitudial_crack.png",
-      "source": "D:/PhD/Datasets/classification/PaveDistress\\Crack\\Longitudial crack\\1.7636808.png",
+      "source": "1.7636808.png",
       "classes": [
         "Longitudial crack"
       ],
@@ -19,7 +19,7 @@
     },
     {
       "file": "sample_02_c1_Background.jpg",
-      "source": "D:/PhD/Datasets/classification/PaveDistress\\Background\\470.5402736.jpg",
+      "source": "470.5402736.jpg",
       "classes": [
         "Background"
       ],
@@ -36,7 +36,7 @@
     },
     {
       "file": "sample_03_c1_Transverse_crack.jpg",
-      "source": "D:/PhD/Datasets/classification/PaveDistress\\Crack\\Transverse crack\\475.0403444.jpg",
+      "source": "475.0403444.jpg",
       "classes": [
         "Transverse crack"
       ],
@@ -53,7 +53,7 @@
     },
     {
       "file": "sample_04_c1_Background.png",
-      "source": "D:/PhD/Datasets/classification/PaveDistress\\Background\\469.6212596.png",
+      "source": "469.6212596.png",
       "classes": [
         "Background"
       ],
@@ -70,7 +70,7 @@
     },
     {
       "file": "sample_05_c1_Patch.jpg",
-      "source": "D:/PhD/Datasets/classification/PaveDistress\\Patch\\16.0321476.jpg",
+      "source": "16.0321476.jpg",
       "classes": [
         "Patch"
       ],
@@ -87,7 +87,7 @@
     },
     {
       "file": "sample_06_c1_Background.jpg",
-      "source": "D:/PhD/Datasets/classification/PaveDistress\\Background\\479.7097616.jpg",
+      "source": "479.7097616.jpg",
       "classes": [
         "Background"
       ],
@@ -104,7 +104,7 @@
     },
     {
       "file": "sample_07_c1_Other.jpg",
-      "source": "D:/PhD/Datasets/classification/PaveDistress\\Other\\0.1135860.jpg",
+      "source": "0.1135860.jpg",
       "classes": [
         "Other"
       ],
@@ -121,7 +121,7 @@
     },
     {
       "file": "sample_08_c1_Background.png",
-      "source": "D:/PhD/Datasets/classification/PaveDistress\\Background\\0.6051036.png",
+      "source": "0.6051036.png",
       "classes": [
         "Background"
       ],
@@ -138,7 +138,7 @@
     },
     {
       "file": "sample_09_c1_Map_crack.png",
-      "source": "D:/PhD/Datasets/classification/PaveDistress\\Crack\\Map crack\\14.2725972.png",
+      "source": "14.2725972.png",
       "classes": [
         "Map crack"
       ],
@@ -155,7 +155,7 @@
     },
     {
       "file": "sample_10_c1_Pothole.png",
-      "source": "D:/PhD/Datasets/classification/PaveDistress\\Pothole\\1534.2841112.png",
+      "source": "1534.2841112.png",
       "classes": [
         "Pothole"
       ],
