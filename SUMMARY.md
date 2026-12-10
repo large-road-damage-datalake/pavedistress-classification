@@ -10,3 +10,7 @@
 Primary references:
 - Dataset DOI: 10.17632/f46zt2g83x.1
 - Related article DOI: 10.1016/j.dib.2024.111111
+
+## Notes
+
+- 1,147 files are byte-identical copies of other files in the package. LRDDB image totals count each image once, so this package adds 4,885 unique images.
